@@ -23,13 +23,12 @@ Currently I'm an MS student at Princeton, where I work with Mae Milano and Grace
 
 ## Publications
 
-### Information-Theoretic Communication Lower Bounds for Sparse Matrix Multiplication 
+### Information-Theoretic Communication Lower Bounds for Sparse Matrix Multiplication
 Grace Dinh, Vivienne Goyal, Raye Kimmerer, James Demmel, Zhiru Zhang
 
-*Submitted to SPAA '27*
+_Submitted to SPAA '27, Under Review_ _([Preprint](https://arxiv.org/abs/2611.40250))_
 
 Developed a novel method for programmatically finding communication lower bounds for nested loops accessing arrays, and derived new communication lower bounds for SpGEMM in both sequential and parallel machine models.
-
 
 ---
 
